@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router";
 import { fetchPokemon, NotFoundError } from "../api";
+import { TeamButton } from "../components/TeamButton";
 
 export function PokemonPage() {
   const { name } = useParams();
@@ -58,6 +59,7 @@ export function PokemonPage() {
             </li>
           ))}
         </ul>
+        <TeamButton pokemon={pokemon} />
       </>
     );
   }
